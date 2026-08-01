@@ -2,7 +2,7 @@
 Two Pointers is a pattern where two pointers iterate through the data structure in tandem until one or both of the pointers hit a certain condition. Two Pointers is often useful when searching pairs in a sorted array or linked list; for example, when you have to compare each element of an array to its other elements.
 
 * **Converging pointers:** pointers start at opposite ends of the data structure and then move inward towards each other. The pointers adjust their positions based on comparison until certain condition is met or they cross each other
-	![[two-pointers-converging-1.png]]
+	![[converging-pointers-1.png]]
 	
 	![[converging-pointers-2.png]]
 * **Parallel pointers**: pointers starts at the same end, usually the beginning and move in the same direction. The right pointer is used to find information and the left pointer is used to track progress or maintain constraints. **_Sliding window_** _is a popular variation of this approach_
